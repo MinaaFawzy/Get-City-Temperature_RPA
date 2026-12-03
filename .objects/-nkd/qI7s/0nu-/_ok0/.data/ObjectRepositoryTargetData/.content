@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="xfTDkd76eUemb8uc-S4ccw" Reference="dzGtA82iA0SxRA13zteFlw/_ok0XDvASUuBUe2xITGpOg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="google.com.eg/search" DesignTimeRectangle="1062, 303, 53, 53" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='wob_tm' tag='SPAN' /&gt;" Guid="09594e57-a808-4fc3-90e5-1a2793c42427" ScopeSelectorArgument="&lt;html app='msedge.exe' title='cairo temperature - بحث Google‏' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="9fb7965d5fc28fd295b21200d13a71fd.jpg" xmlns="">0p8GBYU7fR0y0K3hZ0eAVZA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

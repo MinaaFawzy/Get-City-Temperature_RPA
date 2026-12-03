@@ -1,0 +1,14 @@
+﻿{
+  "Name": "TEXTAREA ti6dpd",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "CDiGMjfCo0OzUMkXm2ZPtg",
+  "Reference": "dzGtA82iA0SxRA13zteFlw/CDiGMjfCo0OzUMkXm2ZPtg",
+  "ParentRef": "dzGtA82iA0SxRA13zteFlw/_OIeRq0-zkeat9mOr0Bs1A",
+  "Created": "2026-12-02T17:53:32.9285246Z",
+  "Updated": "2026-12-02T17:53:32.9285246Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

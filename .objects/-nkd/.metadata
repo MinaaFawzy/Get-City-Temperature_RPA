@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Edge cairo temperature - بحث Google‏",
+  "Type": "App",
+  "Id": "-nkde85FTUWcII1WBHuWvw",
+  "Reference": "dzGtA82iA0SxRA13zteFlw/-nkde85FTUWcII1WBHuWvw",
+  "Created": "2026-12-02T18:03:57.3371936Z",
+  "Updated": "2026-12-02T18:03:57.3371936Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
